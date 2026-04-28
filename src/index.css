@@ -1,0 +1,36 @@
+/* Global Foundation */
+
+:root {
+    --bg: #040201;
+    --panel: #111;
+    --muted: #d1b950;
+    --text: #fff;
+    --text-inverted: #111;
+    --primary: #ffda44;
+    --primary-soft: #ffe78d;
+    --accent: #d62817;
+    --border: #6b3b00;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: radial-gradient(circle at 25% 20%, #ffda44 0%, #d62817 30%, #120800 70%, #040201 100%);
+    color: var(--text);
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+a,
+button {
+    font-family: inherit;
+}
+
+code {
+    font-family: 'Fira Code', Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
